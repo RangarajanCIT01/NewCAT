@@ -1,0 +1,18 @@
+{
+
+	"VerifyDashboard": {
+		"Label_PatronHolds": "Your Patron Holds",
+		"Label_TotalCheckouts": "Total Checkouts",
+		"Label_TotalCopies": "Total Copies in Collections"
+	},
+	
+	"VerifyMARC": {
+		"Status_Pending": "Pending",
+		"Status_Completed": "Completed"
+	},
+	
+	"VerifyMARCSingle": {
+		"ISBN": "9781250321589"
+	}
+	
+}

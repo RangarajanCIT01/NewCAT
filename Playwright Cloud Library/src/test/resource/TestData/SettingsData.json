@@ -1,0 +1,40 @@
+{
+	"settingDetails": {
+		"Support_Email": "buyerqa3@gmail.com",
+		"Library_Website": "https://library2.com",
+		"Support_Website": "https://www.yahoo.com",
+		"Language": "English",
+		"ReportText": "Welcome",
+		"SuccessMessage": "The save was successful!"
+	},
+	"verifyPatronSettings": {
+		"Patron_Checkouts": "2",
+		"Patron_HoldsPer": "2",
+		"Patron_MonthlySuggestions": "2",
+		"Patron_HoldQueue": "2",
+		"Patron_Loan": "2",
+		"SuccessMessage": "The save was successful!",
+		"RestrictCategory": "fiction"
+	},
+	"verifyLibraryStaff": {
+		"User_Email": "buyer@gmail.com",
+		"User_FirstName": "buyer",
+		"User_LastName": "abc",
+		"SuccessMessage" : "User added successfully"
+	},
+	"verifyPayPerUse": {
+		"EBook_MonthlyBudget": "13",
+		"EBook_MaxTitlePrice": "13",
+		"EBook_MaxPatronLimit": "13",
+		"EBook_Buyer": "Nayan Apkari",
+		"EBook_EmailNotification": "Sam White",
+		"EBook_POReference": "13_EBOOK",
+		
+		"Audio_MonthlyBudget": "13",
+		"Audio_MaxTitlePrice": "13",
+		"Audio_MaxPatronLimit": "13",
+		"Audio_Buyer": "Yahoo user",
+		"Audio_EmailNotification": "Sam White",
+		"Audio_POReference": "13_AUDIOBOOK"
+	}
+}

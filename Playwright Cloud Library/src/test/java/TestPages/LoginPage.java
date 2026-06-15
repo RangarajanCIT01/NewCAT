@@ -1,0 +1,33 @@
+package TestPages;
+
+import com.microsoft.playwright.Page;
+
+import BaseClass.BaseTest;
+
+public class LoginPage extends BaseTest {
+
+	private Page page;
+	private String username = "//input[@id='auth_email']";
+	private String password = "//input[@id='auth_password']";
+	private String loginButton = "//button[@class='primary loginButton']";
+
+	public LoginPage(Page page) {
+		this.page = page;
+	}
+
+	public void enterUserName(String userName) throws Exception {
+		waitForVisibilityOf(username);
+		fillText(username, userName);
+	}
+
+	public void enterPassword(String passWord) throws Exception {
+		waitForVisibilityOf(password);
+		fillText(password, passWord);
+	}
+
+	public void clickLogin() throws Exception {
+		waitForVisibilityOf(loginButton);
+		clickElement(loginButton);
+	}
+
+}

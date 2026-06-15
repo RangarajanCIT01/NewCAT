@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Parallel Suite" >
+
+  <test name="Parallel Test1" parallel="classes" thread-count="1">
+     <classes>
+      <class name="TestCases.Resources_Test"/>
+      <class name="TestCases.Support_Test"/>
+      <class name="TestCases.ColAdvSearch_Test"/>
+      <class name="TestCases.SearchAdv_Test"/>
+      <class name="TestCases.SearchCombinations"/>
+      <class name="TestCases.Spotlight_Checkbox"/>
+      <class name="TestCases.Col_NotForSale"/>
+      <class name="TestCases.Messages_Test"/>
+      <class name="TestCases.Shelves_Test"/>
+      <class name="TestCases.CuratedLists_Test"/>
+      <class name="TestCases.Spotlight_Test"/>
+      <class name="TestCases.SearchISBN_Test"/>  
+      <class name="TestCases.ColISBN_Test"/>   
+      <class name="TestCases.Cart_Test"/>    
+      <class name="TestCases.SearchLeftPanel_Test"/> 
+      <class name="TestCases.SavedSearch_Test"/>
+                            
+    </classes>
+  </test>
+</suite> <!-- Suite -->
+
+

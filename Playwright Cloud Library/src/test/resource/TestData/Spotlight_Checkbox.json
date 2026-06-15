@@ -1,0 +1,38 @@
+{
+	"Editor": {
+		"Book_PageSize": "10"
+	},
+	"verifyCreateNewCart": {
+		"CartName": "AddBooks_SpotlightCheckbox",
+		"CartDesciption": "This is AddBooks Cart for Spotlight",
+		"SuccessMessage": "CartAdded",
+		"CartAdded": "Cart created successfully."
+	},
+	"AddToCart": {
+		"CartName": "AddBooks_SpotlightCheckbox",
+		"Book_Title": "Science",
+		"CartAddtoMessage": "Added successfully."
+	},
+	"verifyTitlesInCart": {
+		"CartBookTitleCount": "1-1 of 1 Titles",
+		"CartBulkBookTitleCount": "1-1 of 1 Titles"
+	},
+	"verifyBulkTitlesInCart": {
+		"CartBulkBookTitleCount": "1-10 of 10 Titles"
+	},
+	"verifyDeleteNewCart": {
+		"CartName": "AddBooks_SpotlightCheckbox",
+		"CartDeleteSuccessMessage": "Cart deleted successfully."
+	},
+	"spotlightdetails": {
+		"CartName": "AdultsNonFiction",
+		"CartAddtoMessage": "Added successfully.",
+		"CartBookTitleCount": "1-6 of 6 Titles"
+	},
+	
+	"AddBulkTitlesSpotlight": {
+		"CartName": "AdultsNonFiction",
+		"CartAddtoMessage": "Added successfully.",
+		"CartBookTitleCount": "1-6 of 6 Titles"
+	}
+}
